@@ -1,0 +1,81 @@
+.TimerItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.digitsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+.box {
+  width: 70px;
+  height: 70px;
+  background: var(--bg-color-box);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.value {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+}
+
+.label {
+  font-size: 14px;
+  color: white;
+  text-transform: lowercase;
+}
+
+/* Адаптив для планшетов */
+@media (max-width: 768px) {
+  .box {
+    width: 55px;
+    height: 55px;
+  }
+
+  .value {
+    font-size: 28px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .digitsContainer {
+    gap: 4px;
+  }
+
+  .TimerItem {
+    gap: 6px;
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 576px) {
+  .box {
+    width: 50px;
+    height: 50px;
+  }
+
+  .value {
+    font-size: 24px;
+  }
+
+  .label {
+    font-size: 11px;
+  }
+
+  .digitsContainer {
+    gap: 3px;
+  }
+
+  .TimerItem {
+    gap: 5px;
+  }
+}

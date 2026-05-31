@@ -1,0 +1,23 @@
+.Title {
+  font-size: 64px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Адаптив для планшетов */
+@media (max-width: 768px) {
+  .Title {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 576px) {
+  .Title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    padding: 0 10px;
+  }
+}

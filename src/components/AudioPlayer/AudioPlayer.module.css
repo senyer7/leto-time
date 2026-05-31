@@ -1,0 +1,43 @@
+.message {
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  z-index: 1000;
+  animation: pulse 3.5s ease-in-out infinite;
+  white-space: nowrap;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .message {
+    font-size: 12px;
+    padding: 8px 16px;
+    bottom: 70px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .message {
+    font-size: 10px;
+    padding: 6px 12px;
+    white-space: normal;
+    text-align: center;
+    width: 90%;
+  }
+}
